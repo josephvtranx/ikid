@@ -1,24 +1,165 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="13122.16" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="24506" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="Z4l-dc-Hxd">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
     <dependencies>
-        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="13104.12"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24504"/>
         <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
         <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
     </dependencies>
     <scenes>
-        <!--View Controller-->
-        <scene sceneID="tne-QT-ifu">
+        <!--Tab Bar Controller-->
+        <scene sceneID="dsN-cG-WUG">
             <objects>
-                <viewController id="BYZ-38-t0r" customClass="ViewController" customModuleProvider="target" sceneMemberID="viewController">
-                    <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
-                        <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
-                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
-                        <color key="backgroundColor" xcode11CocoaTouchSystemColor="systemBackgroundColor" cocoaTouchSystemColor="whiteColor"/>
-                        <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
-                    </view>
-                </viewController>
-                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+                <tabBarController id="Z4l-dc-Hxd" sceneMemberID="viewController">
+                    <tabBar key="tabBar" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" id="wEu-SB-lG1">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="49"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    </tabBar>
+                    <connections>
+                        <segue destination="Y3g-B5-i13" kind="relationship" relationship="viewControllers" id="15w-Im-PaV"/>
+                        <segue destination="Uy7-M2-61T" kind="relationship" relationship="viewControllers" id="uay-cq-M7H"/>
+                        <segue destination="5kL-WZ-d4E" kind="relationship" relationship="viewControllers" id="5RE-HK-jNC"/>
+                    </connections>
+                </tabBarController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="I1O-FQ-6h5" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
             </objects>
+            <point key="canvasLocation" x="-91" y="-73"/>
+        </scene>
+        <!--Pun-->
+        <scene sceneID="WAg-Bk-LlH">
+            <objects>
+                <viewController title="Pun" id="Y3g-B5-i13" customClass="JokeViewController" customModule="ikid" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="nMe-hI-e17">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="75F-ek-7um">
+                                <rect key="frame" x="313" y="676" width="60" height="39"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="Next"/>
+                                <connections>
+                                    <action selector="nextTapped:" destination="Y3g-B5-i13" eventType="touchUpInside" id="R0r-Vg-lrO"/>
+                                </connections>
+                            </button>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Question" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="SwM-o7-sdF">
+                                <rect key="frame" x="20" y="408" width="353" height="36"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="30"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="HAC-t4-oPh"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="SwM-o7-sdF" firstAttribute="leading" secondItem="HAC-t4-oPh" secondAttribute="leading" constant="20" id="8zf-DT-uJr"/>
+                            <constraint firstItem="HAC-t4-oPh" firstAttribute="trailing" secondItem="SwM-o7-sdF" secondAttribute="trailing" constant="20" id="FDU-jB-80z"/>
+                            <constraint firstItem="HAC-t4-oPh" firstAttribute="bottom" secondItem="75F-ek-7um" secondAttribute="bottom" constant="20" id="FYW-D5-0FU"/>
+                            <constraint firstItem="HAC-t4-oPh" firstAttribute="trailing" secondItem="75F-ek-7um" secondAttribute="trailing" constant="20" id="XFC-H5-oD1"/>
+                            <constraint firstItem="SwM-o7-sdF" firstAttribute="centerY" secondItem="nMe-hI-e17" secondAttribute="centerY" id="aBf-DI-Y27"/>
+                            <constraint firstItem="SwM-o7-sdF" firstAttribute="centerX" secondItem="nMe-hI-e17" secondAttribute="centerX" id="nZB-2k-eSB"/>
+                        </constraints>
+                    </view>
+                    <tabBarItem key="tabBarItem" title="Pun" id="HCC-Kv-HH7"/>
+                    <connections>
+                        <outlet property="jokeLabel" destination="SwM-o7-sdF" id="M27-gz-Vnx"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="y7k-9A-FwN" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1547" y="-73"/>
+        </scene>
+        <!--Dad-->
+        <scene sceneID="ivC-op-bJu">
+            <objects>
+                <viewController title="Dad" id="Uy7-M2-61T" customClass="JokeViewController" customModule="ikid" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="b18-fb-KKq">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="iyq-Eb-ViE">
+                                <rect key="frame" x="313" y="676" width="60" height="39"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="Next"/>
+                                <connections>
+                                    <action selector="nextTapped:" destination="Uy7-M2-61T" eventType="touchUpInside" id="iOt-Aj-RZW"/>
+                                </connections>
+                            </button>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Question" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Hnf-nV-BvC">
+                                <rect key="frame" x="20" y="408" width="353" height="36"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="30"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="FaP-v1-st5"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="FaP-v1-st5" firstAttribute="bottom" secondItem="iyq-Eb-ViE" secondAttribute="bottom" constant="20" id="0nc-JG-kD3"/>
+                            <constraint firstItem="Hnf-nV-BvC" firstAttribute="centerY" secondItem="b18-fb-KKq" secondAttribute="centerY" id="JWZ-1W-5Db"/>
+                            <constraint firstItem="Hnf-nV-BvC" firstAttribute="centerX" secondItem="b18-fb-KKq" secondAttribute="centerX" id="UkT-J1-eSb"/>
+                            <constraint firstItem="FaP-v1-st5" firstAttribute="trailing" secondItem="iyq-Eb-ViE" secondAttribute="trailing" constant="20" id="hBg-Z1-67h"/>
+                            <constraint firstItem="FaP-v1-st5" firstAttribute="trailing" secondItem="Hnf-nV-BvC" secondAttribute="trailing" constant="20" id="xOE-O0-oIe"/>
+                            <constraint firstItem="Hnf-nV-BvC" firstAttribute="leading" secondItem="FaP-v1-st5" secondAttribute="leading" constant="20" id="zeE-7z-t63"/>
+                        </constraints>
+                    </view>
+                    <tabBarItem key="tabBarItem" title="Dad" id="IWA-W4-7y5"/>
+                    <connections>
+                        <outlet property="jokeLabel" destination="Hnf-nV-BvC" id="DrC-1L-aGN"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="2RP-AF-QkU" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="804" y="345"/>
+        </scene>
+        <!--Good-->
+        <scene sceneID="jQE-9z-1TX">
+            <objects>
+                <viewController title="Good" id="5kL-WZ-d4E" customClass="JokeViewController" customModule="ikid" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="KI5-Gj-2ZT">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="h7J-FC-DLB">
+                                <rect key="frame" x="313" y="676" width="60" height="39"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="Next"/>
+                                <connections>
+                                    <action selector="nextTapped:" destination="5kL-WZ-d4E" eventType="touchUpInside" id="tJk-P1-59U"/>
+                                </connections>
+                            </button>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Question" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="fwv-RA-VFB">
+                                <rect key="frame" x="20" y="408" width="353" height="36"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="30"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="Nte-Ts-0n8"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="Nte-Ts-0n8" firstAttribute="bottom" secondItem="h7J-FC-DLB" secondAttribute="bottom" constant="20" id="0MR-cJ-NJt"/>
+                            <constraint firstItem="fwv-RA-VFB" firstAttribute="centerY" secondItem="KI5-Gj-2ZT" secondAttribute="centerY" id="GVi-OS-DLj"/>
+                            <constraint firstItem="Nte-Ts-0n8" firstAttribute="trailing" secondItem="h7J-FC-DLB" secondAttribute="trailing" constant="20" id="Gwt-6w-WmP"/>
+                            <constraint firstItem="Nte-Ts-0n8" firstAttribute="trailing" secondItem="fwv-RA-VFB" secondAttribute="trailing" constant="20" id="OHA-he-uNy"/>
+                            <constraint firstItem="fwv-RA-VFB" firstAttribute="centerX" secondItem="KI5-Gj-2ZT" secondAttribute="centerX" id="TAS-bM-lco"/>
+                            <constraint firstItem="fwv-RA-VFB" firstAttribute="leading" secondItem="Nte-Ts-0n8" secondAttribute="leading" constant="20" id="dlQ-aU-o6H"/>
+                        </constraints>
+                    </view>
+                    <tabBarItem key="tabBarItem" title="Good" id="NUN-tk-89N"/>
+                    <connections>
+                        <outlet property="jokeLabel" destination="fwv-RA-VFB" id="AVC-WX-JBO"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="CfE-PZ-oSH" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="804" y="-546"/>
         </scene>
     </scenes>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
 </document>
